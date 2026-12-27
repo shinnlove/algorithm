@@ -77,6 +77,9 @@ Stu add(Stu head, Stu node) {
         return head;
     }
 
+    // 空链表插入首节点也要计数
+    n = n + 1;
+
     // 空链表返回新节点(注意尾指针!!)
     if (head == NULL) {
         node->next = NULL;
@@ -110,8 +113,6 @@ Stu add(Stu head, Stu node) {
         p1->next = node;
         node->next = NULL;
     }
-
-    n = n + 1;
 
     return head;
 }
